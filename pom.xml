@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<groupId>com.github.example</groupId>
+	<artifactId>sonarqube-nullable-20251127</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+
+	<name>SonarQube Nullable</name>
+	<description>SonarQube False Positive for &#64;Nullable in Interface for &#64;NonNullApi package.</description>
+
+	<properties>
+		<!-- Settings: maven-compiler-plugin -->
+		<maven.compiler.release>25</maven.compiler.release>
+
+		<!-- Settings: maven-resource-plugin -->
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<project.source.sourceEncoding>UTF-8</project.source.sourceEncoding>
+		<project.report.sourceEncoding>UTF-8</project.report.sourceEncoding>
+
+		<!-- Settings: maven-build -->
+		<maven.build.timestamp.format>yyyy-MM-dd&apos;T&apos;HH:mm:ss&apos;Z&apos;</maven.build.timestamp.format>
+	</properties>
+
+	<dependencies>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter</artifactId>
+			<version>4.0.0</version>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.data</groupId>
+			<artifactId>spring-data-mongodb</artifactId>
+			<version>5.0.0</version>
+		</dependency>
+	</dependencies>
+</project>
